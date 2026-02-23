@@ -1299,12 +1299,13 @@ historyRecordDurationSkip: 12px;
 historyRecordDurationFg: historyComposeAreaFg;
 historyRecordTTLLineWidth: 2px;
 
-historyRecordMainBlobMinRadius: 23px;
-historyRecordMainBlobMaxRadius: 37px;
-historyRecordMinorBlobMinRadius: 40px;
-historyRecordMinorBlobMaxRadius: 47px;
-historyRecordMajorBlobMinRadius: 43px;
-historyRecordMajorBlobMaxRadius: 50px;
+// Enlarged by ~30% for better hit area
+historyRecordMainBlobMinRadius: 30px;
+historyRecordMainBlobMaxRadius: 48px;
+historyRecordMinorBlobMinRadius: 52px;
+historyRecordMinorBlobMaxRadius: 61px;
+historyRecordMajorBlobMinRadius: 56px;
+historyRecordMajorBlobMaxRadius: 65px;
 
 historyRecordTextStyle: TextStyle(defaultTextStyle) {
 	font: historyRecordFont;

@@ -884,9 +884,10 @@ void SubsectionTabs::refreshSlice() {
 	_beforeSkipped = std::max(0, int(from - chats.begin()));
 	_afterAvailable = std::max(0, int(chats.end() - till));
 	_afterSkipped = list->loaded() ? _afterAvailable : std::optional<int>();
-	if (from == chats.begin()) {
-		push(_history);
-	}
+	// Removed: "All Topics" tab - users accidentally click it
+	// if (from == chats.begin()) {
+	// 	push(_history);
+	// }
 	for (auto i = from; i != till; ++i) {
 		push((*i)->thread());
 	}
